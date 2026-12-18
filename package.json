@@ -1,0 +1,15 @@
+{
+  "name": "gesture-cloud",
+  "version": "2.0.0",
+  "description": "Local-first WebGL2 point cloud controlled by hand landmarks, classic CV, eye gaze, voice commands, and mouse/touch.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/unit/*.test.mjs",
+    "test:e2e": "python3 tests/e2e_playwright.py"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
